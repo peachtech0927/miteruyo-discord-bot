@@ -15,6 +15,5 @@ RUN apk --no-cache add ca-certificates tzdata
 WORKDIR /root/
 
 COPY --from=builder /app/main .
-COPY .env .
 
 CMD ["./main"]
