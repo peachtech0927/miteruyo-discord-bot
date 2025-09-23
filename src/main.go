@@ -87,10 +87,10 @@ func fetchAllUsers(s *discordgo.Session) error {
 }
 
 func main() {
-	errs := godotenv.Load()
-	if errs != nil {
-		log.Fatal("Error loading .env file")
-	}
+	// errs := godotenv.Load()
+	// if errs != nil {
+	// 	log.Fatal("Error loading .env file")
+	// }
 	token := os.Getenv("DISCORD_TOKEN")
 	if token == "" {
 		log.Fatal("DISCORD_TOKEN is not set.")
