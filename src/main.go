@@ -10,7 +10,7 @@ import (
 	"time"
 	_ "github.com/lib/pq"
 	"github.com/bwmarrin/discordgo"
-	 "github.com/joho/godotenv"
+	//  "github.com/joho/godotenv"
 )
 
 var db *sql.DB
