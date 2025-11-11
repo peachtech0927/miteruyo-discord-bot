@@ -1,1 +1,4 @@
+## 概要
+サークル内で稼働しているDiscordBotです。
+サークルのDiscordサーバーで発言された内容をPostgreSQLに保存するbotです
 
